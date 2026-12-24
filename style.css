@@ -1,0 +1,22 @@
+@font-face {    
+    font-family: 'newFont';    
+    src: url('mapolice.ttf'); } 
+h1 {    text-align: center;    
+    font-family: 'newFont', sans-serif;    
+    color: #0b6fbf; } 
+p { font-size: 22px; }
+.serif   { 
+    font-family: 'Times New Roman', serif; } 
+.sans    {
+    font-family: Arial, sans-serif; } 
+.cursive { 
+    font-family: 'Comic Sans MS', cursive; } 
+.mono    { 
+    font-family: 'Courier New', monospace; 
+} 
+.fantasy { 
+    font-family: Impact, fantasy; 
+}
+.pile {    
+    font-family: 'Helvetica Neue', Helvetica, sans-serif; 
+}
